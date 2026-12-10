@@ -13,7 +13,7 @@ class HTMLNode :
         if self.props == None :
             return out
         for prop in self.props :
-            out += f" {prop}=\"{props[prop]}\""
+            out += f" {prop}=\"{self.props[prop]}\""
         return out
 
     def __eq__(self, other:TextNode) :
