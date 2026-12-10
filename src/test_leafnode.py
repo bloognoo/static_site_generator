@@ -45,7 +45,7 @@ class TestLeafNode(unittest.TestCase):
     def test_leaf_to_html_a(self):
         node = LeafNode("a", "Click Me!", { "href":"https://www.moonforge.com"})
         html = node.to_html()
-        print(f"HTML: {html}")
+        # print(f"HTML: {html}")
         self.assertEqual(html,"<a href=\"https://www.moonforge.com\">Click Me!</a>")
 
     def test_leaf_no_value(self):

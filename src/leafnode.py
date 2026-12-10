@@ -8,10 +8,10 @@ class LeafNode(HTMLNode) :
         if self.value == None :
             raise ValueError("all leafnodes must have a value")
         if self.tag == None :
-            return value
+            return self.value
         
         propstr = self.props_to_html()
-        print(f"PROPSTR: {propstr}")
+        # print(f"PROPSTR: {propstr}")
         return f"<{self.tag}{propstr}>{self.value}</{self.tag}>"
 
     def __eq__(self, other:TextNode) :
